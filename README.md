@@ -1,65 +1,25 @@
-# ksteachjs README
+# ksteachjs
 
-This is the README for your extension "ksteachjs". After writing up a brief description, we recommend including the following sections.
+code snippets for vs code
 
-## Features
+https://marketplace.visualstudio.com/
 
-Describe specific features of your extension including screenshots of your extension in action. Image paths are relative to this README file.
+https://marketplace.visualstudio.com/manage/publishers/KeshavSoft
 
-For example if there is an image subfolder under your extension project workspace:
+https://code.visualstudio.com/api/working-with-extensions/publishing-extension
 
-\!\[feature X\]\(images/feature-x.png\)
+vsce package
 
-> Tip: Many popular extensions utilize animations. This is an excellent way to show off your extension! We recommend short, focused animations that are easy to follow.
+nknnkumar@yahoo.com
 
-## Requirements
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/048441a8-849d-43d4-955b-a79b4ed082cb" />
 
-If you have any requirements or dependencies, add a section describing those and how to install and configure them.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/dc888e7c-6526-4851-bcac-8f9916f9f6ad" />
 
-## Extension Settings
 
-Include if your extension adds any VS Code settings through the `contributes.configuration` extension point.
+   "emmet.showExpandedAbbreviation": "never"
 
-For example:
+   
 
-This extension contributes the following settings:
 
-* `myExtension.enable`: Enable/disable this extension.
-* `myExtension.thing`: Set to `blah` to do something.
-
-## Known Issues
-
-Calling out known issues can help limit users opening duplicate issues against your extension.
-
-## Release Notes
-
-Users appreciate release notes as you update your extension.
-
-### 1.0.0
-
-Initial release of ...
-
-### 1.0.1
-
-Fixed issue #.
-
-### 1.1.0
-
-Added features X, Y, and Z.
-
----
-
-## Working with Markdown
-
-You can author your README using Visual Studio Code. Here are some useful editor keyboard shortcuts:
-
-* Split the editor (`Cmd+\` on macOS or `Ctrl+\` on Windows and Linux).
-* Toggle preview (`Shift+Cmd+V` on macOS or `Shift+Ctrl+V` on Windows and Linux).
-* Press `Ctrl+Space` (Windows, Linux, macOS) to see a list of Markdown snippets.
-
-## For more information
-
-* [Visual Studio Code's Markdown Support](http://code.visualstudio.com/docs/languages/markdown)
-* [Markdown Syntax Reference](https://help.github.com/articles/markdown-basics/)
-
-**Enjoy!**
+all needed added to publish
