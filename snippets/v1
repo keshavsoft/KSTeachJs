@@ -1,0 +1,12 @@
+{
+    "ArrowFunction": {
+        "scope": "javascript",
+        "prefix": "ArrowFunction",
+        "body": [
+            "const jF1 = () => {",
+            "",
+            "};"
+        ],
+        "description": "ArrowFunction"
+    }
+}
